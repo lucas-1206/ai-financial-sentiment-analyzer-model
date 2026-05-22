@@ -1,0 +1,10 @@
+Company Name: NVIDIA Corporation
+Ticker: NVDA
+Date: 2024-05-22
+Quarter: Q1 2025
+
+Prepared Remarks
+NVIDIA reported rapid data center growth driven by accelerated computing and generative AI demand. Management described broad customer interest across cloud service providers, enterprises, and sovereign AI initiatives. Supply improved during the quarter, though demand continued to exceed available capacity for leading products.
+
+Q&A
+Analysts asked about order visibility, competition, and gross margin sustainability. Management said the product roadmap and software ecosystem remain key differentiators. Executives noted that supply chain execution is a central operational priority and that customer demand spans training and inference workloads.

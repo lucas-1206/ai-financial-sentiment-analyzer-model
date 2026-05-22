@@ -1,0 +1,10 @@
+Company Name: Microsoft Corporation
+Ticker: MSFT
+Date: 2025-01-29
+Quarter: Q2 2025
+
+Prepared Remarks
+Microsoft delivered double-digit revenue growth across productivity software and cloud services. Management highlighted strong adoption of AI-enabled enterprise products and disciplined operating expense growth. The company warned that cloud capacity additions would continue to influence margins over the next several quarters.
+
+Q&A
+Questions centered on customer return on investment from AI tools and the pace of Azure growth. Executives said usage intensity was rising as customers moved from pilots to broader deployments. They also emphasized security demand as a driver of bundled product adoption.

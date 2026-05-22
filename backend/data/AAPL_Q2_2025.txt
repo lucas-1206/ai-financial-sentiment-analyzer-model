@@ -1,0 +1,10 @@
+Company Name: Apple Inc.
+Ticker: AAPL
+Date: 2025-05-01
+Quarter: Q2 2025
+
+Prepared Remarks
+Apple delivered revenue above internal expectations as services reached a new quarterly high and Mac demand improved with the latest silicon refresh. The company emphasized active cost management and a healthy balance sheet. Management also noted that regulatory changes in digital marketplaces could create uncertainty for services growth in certain regions.
+
+Q&A
+Questions focused on services take rates, artificial intelligence features, and emerging market demand. Executives said customer engagement remained strong and that new software capabilities were expected to deepen ecosystem usage. They declined to quantify the potential regulatory impact but said the company is adapting its operating model market by market.

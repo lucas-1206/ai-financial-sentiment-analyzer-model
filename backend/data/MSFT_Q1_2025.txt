@@ -1,0 +1,10 @@
+Company Name: Microsoft Corporation
+Ticker: MSFT
+Date: 2024-10-30
+Quarter: Q1 2025
+
+Prepared Remarks
+Microsoft reported strong cloud revenue growth, led by Azure consumption and enterprise demand for AI infrastructure. Management said commercial bookings remained healthy and that customers are consolidating workloads on the company's cloud and productivity platforms. Capital expenditures rose as the company expanded data center capacity.
+
+Q&A
+Analysts focused on AI monetization, gross margin pressure, and capacity timing. Management said demand continued to exceed available supply in some regions, while long-term contracts improved visibility. Executives acknowledged near-term depreciation and energy costs but framed them as investments in durable platform growth.
