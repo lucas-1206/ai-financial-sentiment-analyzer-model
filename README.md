@@ -13,7 +13,7 @@ A financial NLP dashboard that classifies sentiment, tracks earnings-call tone, 
 - Flags large positive or negative tone shifts.
 - Extracts risk themes, guidance signals, key metrics, and executive summaries.
 - Serves the analysis through a Flask API.
-- Displays the results in a dark React dashboard with charts and comparison views.
+- Displays the results in a polished React dashboard with model cards, metrics, charts, and comparison views.
 
 ## Dataset
 
